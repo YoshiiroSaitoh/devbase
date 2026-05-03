@@ -1,0 +1,20 @@
+# ==== Packer ====
+**/output-ubuntu/
+**/packer_cache/
+
+# ==== Backup files ====
+**/bk_*
+
+# ==== Artifacts ====
+*.box
+*.iso
+
+# ==== Vagrant ====
+**/.vagrant/
+
+# ==== Env ====
+.env
+*.auto.pkrvars.hcl
+
+# ==== Logs ====
+*.log
